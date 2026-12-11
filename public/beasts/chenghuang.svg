@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="68%">
+      <stop offset="0%" stop-color="#1a1d28" />
+      <stop offset="65%" stop-color="#0e1017" />
+      <stop offset="100%" stop-color="#07080c" />
+    </radialGradient>
+    <radialGradient id="aura" cx="50%" cy="46%" r="36%">
+      <stop offset="0%" stop-color="#e0b84c" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#e0b84c" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="goldLine" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ebd07d" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#d4af37" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#ebd07d" stop-opacity="0.85" />
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="800" fill="url(#bg)" />
+  <rect width="600" height="800" fill="url(#aura)" />
+
+  <!-- 外框与古籍回纹角 -->
+  <rect x="28" y="28" width="544" height="744" rx="12" fill="none" stroke="url(#goldLine)" stroke-width="1.5" opacity="0.65" />
+  <rect x="40" y="40" width="520" height="720" rx="8" fill="none" stroke="#d4af37" stroke-width="0.75" opacity="0.3" stroke-dasharray="6 6" />
+
+  <!-- 中央星宿圆环 -->
+  <circle cx="300" cy="365" r="158" fill="none" stroke="#d4af37" stroke-width="1" opacity="0.28" />
+  <circle cx="300" cy="365" r="144" fill="none" stroke="#d4af37" stroke-width="0.75" opacity="0.18" stroke-dasharray="4 8" />
+  <circle cx="300" cy="365" r="108" fill="none" stroke="#e0b84c" stroke-width="1.2" opacity="0.35" />
+
+  <!-- 顶部卷域标签 -->
+  <text x="300" y="108" text-anchor="middle" fill="#d4af37" font-family="'Songti SC','SimSun',serif" font-size="18" letter-spacing="8" opacity="0.85">西方卷</text>
+  <line x1="210" y1="126" x2="390" y2="126" stroke="#d4af37" stroke-width="0.8" opacity="0.35" />
+
+  <!-- 异兽名号 -->
+  <text x="300" y="384" text-anchor="middle" fill="#efe6d3" font-family="'Noto Serif SC','Songti SC','SimSun',serif" font-size="68" font-weight="700" letter-spacing="10">乘黄</text>
+  <text x="300" y="428" text-anchor="middle" fill="#d4af37" font-family="Georgia, serif" font-size="15" letter-spacing="5" opacity="0.8">CHENG HUANG</text>
+
+  <!-- 朱砂印章 -->
+  <rect x="262" y="468" width="76" height="32" rx="4" fill="#b83b35" stroke="#f7dfd9" stroke-opacity="0.35" stroke-width="1" />
+  <text x="300" y="490" text-anchor="middle" fill="#f9ebe8" font-family="'Songti SC','SimSun',serif" font-size="15" font-weight="700" letter-spacing="4">吉寿</text>
+
+  <!-- 底部典籍出处与待绘提示 -->
+  <text x="300" y="646" text-anchor="middle" fill="#a89f8d" font-family="'Songti SC','SimSun',serif" font-size="17" letter-spacing="3">海外西经 · 白民之国</text>
+  <rect x="206" y="676" width="188" height="30" rx="15" fill="rgba(212,175,55,0.08)" stroke="#d4af37" stroke-opacity="0.35" stroke-width="1" />
+  <text x="300" y="696" text-anchor="middle" fill="#ebd07d" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="12" letter-spacing="3">图谱已录 · 待绘真形</text>
+</svg>
