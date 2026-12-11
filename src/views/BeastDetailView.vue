@@ -7,6 +7,8 @@ const route = useRoute()
 const router = useRouter()
 
 const isZoomed = ref(false)
+const baseUrl = import.meta.env.BASE_URL
+const resolveAsset = (path: string) => `${baseUrl}${path.replace(/^\/+/, '')}`
 
 const currentIndex = computed(() =>
   allBeasts.findIndex((item) => item.id === String(route.params.id ?? '')),
@@ -69,7 +71,7 @@ onUnmounted(() => window.removeEventListener('keydown', onKeydown))
       <!-- 左侧画卷 -->
       <div class="artwork-panel">
         <div class="artwork-frame" @click="isZoomed = true">
-          <img :src="beast.image" :alt="beast.name" class="artwork-img" />
+          <img :src="resolveAsset(beast.image)" :alt="beast.name" class="artwork-img" />
           <span class="seal-stamp artwork-seal">{{ beast.sealText }}</span>
           <span class="zoom-hint">点击画卷赏析细部</span>
         </div>
@@ -146,7 +148,7 @@ onUnmounted(() => window.removeEventListener('keydown', onKeydown))
         <button type="button" class="lightbox-close" aria-label="关闭大图" @click.stop="isZoomed = false">
           ✕
         </button>
-        <img :src="beast.image" :alt="beast.name" class="lightbox-img" @click.stop />
+        <img :src="resolveAsset(beast.image)" :alt="beast.name" class="lightbox-img" @click.stop />
         <p class="lightbox-caption">{{ beast.name }} · {{ beast.volume }}（按 Esc 或点击空白关闭）</p>
       </div>
     </Teleport>

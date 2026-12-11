@@ -5,6 +5,8 @@ import { allBeasts } from '../data/beasts'
 import type { BeastCategory, BeastRegion, BeastVolume } from '../types/beast'
 
 const router = useRouter()
+const baseUrl = import.meta.env.BASE_URL
+const resolveAsset = (path: string) => `${baseUrl}${path.replace(/^\/+/, '')}`
 
 const keyword = ref('')
 const selectedRegion = ref<'全部' | BeastRegion>('全部')
@@ -181,7 +183,7 @@ function resetFilters() {
         @keydown.space.prevent="openDetail(beast.id)"
       >
         <div class="card-media">
-          <img :src="beast.image" :alt="beast.name" class="card-image" loading="lazy" />
+          <img :src="resolveAsset(beast.image)" :alt="beast.name" class="card-image" loading="lazy" />
           <div class="card-vignette" />
           <span class="card-archive">{{ beast.region }} · {{ beast.archiveNo }}</span>
           <span class="seal-stamp card-seal">{{ beast.sealText }}</span>
