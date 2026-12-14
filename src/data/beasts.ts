@@ -586,7 +586,7 @@ export const allBeasts: Beast[] = [
       '具备“御疫”神效，与东方灾兽“蜚”一吉一凶遥相呼应',
     ],
     lore: '《山海经》中既有行疫之兽“蜚”，亦有御疫之鸟“青耕”。先民将祛病避灾的祈愿寄托于这只青羽白尾的灵鹊之上，尽显古朴的生命关怀。',
-    image: '/beasts/qinggeng.svg',
+    image: '/beasts/qinggeng.jpg',
     archiveNo: '肆',
   },
 ]
