@@ -230,7 +230,7 @@ export const allBeasts: Beast[] = [
       '兼具《西山经》牛身猬毛与《海内北经》翼虎双重异相',
     ],
     lore: '穷奇与饕餮、混沌、梼杌并称“上古四凶”，在汉代画像石与后世志怪体系中，逐渐定型为生有双翼的狰狞飞虎形象。',
-    image: '/beasts/qiongqi.svg',
+    image: '/beasts/qiongqi.jpg',
     archiveNo: '伍',
   },
   {
@@ -255,7 +255,7 @@ export const allBeasts: Beast[] = [
       '蕴含“御兵”祥瑞之力，能止息刀兵之灾',
     ],
     lore: '驳出自《西山经》中曲之山，古籍《管子》亦载齐桓公曾见“驳”能伏虎，因其兼具骏马神姿与猛兽之威，成为古代将帅推崇的祥瑞战兽。',
-    image: '/beasts/bo.svg',
+    image: '/beasts/bo.jpg',
     archiveNo: '陆',
   },
   {
@@ -280,7 +280,7 @@ export const allBeasts: Beast[] = [
       '祥瑞延寿之兆，乘之可享两千岁长寿',
     ],
     lore: '乘黄常被视作天下有道、圣王临朝时方才现世的祥瑞神兽，亦作“飞黄”，后世成语“飞黄腾达”之典故即源于此。',
-    image: '/beasts/chenghuang.svg',
+    image: '/beasts/chenghuang.jpg',
     archiveNo: '柒',
   },
 
@@ -307,7 +307,7 @@ export const allBeasts: Beast[] = [
       '食者不蛊，蕴含辟邪祛魅之奇效',
     ],
     lore: '九尾狐在汉代之前多被视作太平祥瑞与多子多福的象征（如大禹娶涂山氏遇九尾白狐），后世文学演绎中则成为最具东方奇幻色彩的灵狐鼻祖。',
-    image: '/beasts/jiuweihu.svg',
+    image: '/beasts/jiuweihu.jpg',
     archiveNo: '壹',
   },
   {
@@ -332,7 +332,7 @@ export const allBeasts: Beast[] = [
       '自歌自舞，现世即兆天下太平安宁',
     ],
     lore: '《南山经》对凤凰的记载是先秦典籍中最详备、最崇高的神鸟定论，将自然羽禽之美与儒家五德礼制融为一体，成为中华图腾的最高象征之一。',
-    image: '/beasts/fenghuang.svg',
+    image: '/beasts/fenghuang.jpg',
     archiveNo: '贰',
   },
   {
@@ -357,7 +357,7 @@ export const allBeasts: Beast[] = [
       '主掌家族昌盛，“佩之宜子孙”的温润瑞兽',
     ],
     lore: '鹿蜀是《南山经》开篇不久便登场的极美异兽，兼具马的矫健、虎的斑纹与朱砂赤尾，在历代《山海经》绘本与国风插画中人气极高。',
-    image: '/beasts/lushu.svg',
+    image: '/beasts/lushu.jpg',
     archiveNo: '叁',
   },
   {
@@ -382,7 +382,7 @@ export const allBeasts: Beast[] = [
       '善拟婴儿啼声诱捕行旅，性情凶戾',
     ],
     lore: '虽原文称“水有兽焉”，但“其状如雕而有角”使其在后世普遍被描绘为头生羊角或独角的巨型凶禽，是《南山经》中最具神秘压迫感的猛禽异兽。',
-    image: '/beasts/gudiao.svg',
+    image: '/beasts/gudiao.jpg',
     archiveNo: '肆',
   },
 
@@ -484,7 +484,7 @@ export const allBeasts: Beast[] = [
       '古籍称其为至仁之兽，不食活物、不践生草',
     ],
     lore: '驺吾亦作“驺虞”，在先秦与汉代被视作与麒麟、凤凰齐名的最高仁兽之一，象征君王仁德广被、天下太平。',
-    image: '/beasts/zouwu.svg',
+    image: '/beasts/zouwu.jpg',
     archiveNo: '肆',
   },
 
@@ -511,7 +511,7 @@ export const allBeasts: Beast[] = [
       '性情温柔洁净，常行于水雾山林之间',
     ],
     lore: '夫诸出自《中山经》敖岸之山，因“白鹿四角”的绝美意象，成为现代《观山海》风格创作中最具人气的中原神兽之一。',
-    image: '/beasts/fuzhu.svg',
+    image: '/beasts/fuzhu.jpg',
     archiveNo: '壹',
   },
   {
@@ -536,7 +536,7 @@ export const allBeasts: Beast[] = [
       '主司洪水异象，现世则江河漫溢',
     ],
     lore: '化蛇集人、豺、鸟、蛇四种生物特征于一身，是《中山经》水系异兽中最具荒诞奇幻美感的代表，常被视为古人对伊洛水患的畏惧化身。',
-    image: '/beasts/huashe.svg',
+    image: '/beasts/huashe.jpg',
     archiveNo: '贰',
   },
   {
@@ -561,7 +561,7 @@ export const allBeasts: Beast[] = [
       '中原山经中少见的龙首人身气象神明',
     ],
     lore: '计蒙出自《中山经》光山（今湖北一带），兼具龙的神威与人形灵智，是上古地方水神与风雨神明的典型代表。',
-    image: '/beasts/jimeng.svg',
+    image: '/beasts/jimeng.jpg',
     archiveNo: '叁',
   },
   {
